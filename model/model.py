@@ -33,5 +33,5 @@ model.fit(x, y)
 # Save model
 joblib.dump(model, "model.pkl")
 
-print("\nModel trained successfully!")
+print("\nModel trained completed and ran successfully!")
 print("Model saved as model.pkl, added to github repository")
